@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Access</title>
+    <style>
+        /* Simple styling to make it look good */
+        body { 
+            font-family: Arial, sans-serif; 
+            background-color: #f4f4f9; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0;
+        }
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+        .form-box {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 250px;
+        }
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #28a745; /* Green button */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button.login-btn {
+            background-color: #007bff; /* Blue button for login */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="form-box">
+            <h3>Student Sign Up</h3>
+            <form action="/signup" method="POST">
+                <input type="text" name="username" placeholder="New Username" required>
+                <input type="password" name="password" placeholder="New Password" required>
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+
+        <div class="form-box">
+            <h3>Student Login</h3>
+            <form action="/login" method="POST">
+                <input type="text" name="username" placeholder="Your Username" required>
+                <input type="password" name="password" placeholder="Your Password" required>
+                <button class="login-btn" type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
